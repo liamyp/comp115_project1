@@ -33,7 +33,7 @@ The project is structured around input functions:
 ## How to Run
 
 1. Clone or download this repository.
-2. Open the project file `COMP_115_turtle_project.py` or `alternate_turtle_project.py` in your Python IDE or text editor.
+2. Open the project file `project1_city_street.py` or `project1_drawing_canvas.py` in your Python IDE or text editor.
 3. Run the program:
 ### Only if running alternate program:
 * Right click to teleport the pen to your mouse position
